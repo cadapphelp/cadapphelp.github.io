@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rogue Fork: a recipe wheel for iPhone</title>
+<meta name="description" content="Can't decide what's for dinner? Spin the wheel. Rogue Fork crosses one dish with another and gives you the full recipe.">
+<meta property="og:title" content="Rogue Fork">
+<meta property="og:description" content="Spin up a weirdly good dinner.">
+<meta property="og:image" content="https://cadapphelp.github.io/img/share.png">
+<link rel="icon" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<style>
+@font-face{font-family:Fredoka;src:url(/img/fredoka.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ffd75e;color:#2a0f12;font:18px/1.55 system-ui,sans-serif}
+h1,h2{font-family:Fredoka,ui-rounded,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 max(5vw,20px)}
+.brand{display:flex;gap:12px;align-items:center;padding:24px 0;font:700 25px/1 Fredoka,ui-rounded,system-ui,sans-serif}
+.brand svg{width:34px;height:46px}
+.hero{display:grid;gap:40px;align-items:end;padding-top:24px}
+.hero h1{font-size:clamp(46px,9vw,88px)}
+.hero p{font-size:20px;max-width:34ch;margin:22px 0}
+.soon{display:inline-block;background:#d63a22;color:#fff5e6;font-weight:700;padding:12px 22px;border-radius:99px;margin-bottom:40px}
+.phone{display:block;width:min(100%,340px);height:auto;margin:0 auto;border:9px solid #120608;border-bottom:0;border-radius:44px 44px 0 0;aspect-ratio:660/900;object-fit:cover;object-position:top}
+.band{background:#2a0f12;color:#ffd75e}
+.band .wrap,.cream .wrap{display:grid;gap:36px;align-items:end;padding-top:64px}
+.cream{background:#fff5e6}
+h2{font-size:clamp(34px,5.5vw,54px)}
+.text p{max-width:42ch;margin:18px 0 0}.text{padding-bottom:56px}
+.band p{color:#fff5e6}
+footer{background:#d63a22;color:#fff5e6;padding:32px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+footer a{padding:10px 0}
+@media(min-width:760px){.hero,.band .wrap,.cream .wrap{grid-template-columns:1fr 1fr}.band .phone{order:-1}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="brand"><svg viewBox="260 96 644 866" aria-hidden="true"><g transform="translate(-92 -34) rotate(14 512 512) scale(1.12) translate(-22 -22)"><path d="M650 440V330C650 170 850 170 838 300C828 400 716 380 742 296" fill="none" stroke="#e0432a" stroke-width="48" stroke-linecap="round"/><path d="M350 390L350 470Q350 612 470 636L470 860A42 42 0 0 0 554 860L554 636Q674 612 674 470L674 390Z" fill="#2a0f12"/><path d="M374 190V420M474 190V420M574 190V420" fill="none" stroke="#2a0f12" stroke-width="48" stroke-linecap="round"/></g></svg><span>Rogue Fork</span></div></header>
+<main>
+<section class="wrap hero">
+<div><h1>Can't decide? Spin.</h1><p>Rogue Fork takes the shape of one dish and the flavor of another and makes them share a plate.</p><span class="soon">Coming soon to iPhone</span></div>
+<img class="phone" src="/img/wheel.webp" width="660" height="1220" alt="The recipe wheel in the app, with rings for shape, flavor and finish">
+</section>
+<section class="band"><div class="wrap">
+<div class="text"><h2>Two dinners. One plate.</h2><p>Nashville hot lasagna. Birria grilled cheese. Buffalo chicken pot pie. Lock the part you like and spin the rest, or set how weird you want things to get.</p></div>
+<img class="phone" src="/img/dish.webp" width="660" height="1220" loading="lazy" alt="A drawing of Nashville hot chicken lasagna with hot honey">
+</div></section>
+<section class="cream"><div class="wrap">
+<div class="text"><h2>A full recipe, every time</h2><p>Measured ingredients, steps in order, and amounts worked out for one person or eight. Leave out what you don't eat, and save the happy accidents to your cookbook.</p><p>The app mixes these recipes on the spot, so they haven't been test-cooked. If you're cooking around an allergy, read every label.</p></div>
+<img class="phone" src="/img/recipe.webp" width="660" height="1220" loading="lazy" alt="The ingredients list for a recipe in the app">
+</div></section>
+</main>
+<footer><div class="wrap"><a href="/privacy/">Privacy policy</a><a href="/privacy/#support">Support</a><a href="mailto:cadapphelp@gmail.com">cadapphelp@gmail.com</a><span>Made by CadApp</span></div></footer>
+</body>
+</html>
